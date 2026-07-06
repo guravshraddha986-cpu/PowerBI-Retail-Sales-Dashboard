@@ -1,23 +1,26 @@
-# Retail Sales Dashboard
+# 📊 Power BI Retail Sales Dashboard
 
-## Overview
+## Project Overview
 
-This project is an interactive Retail Sales Dashboard built using Power BI.
+This project is an interactive Retail Sales Dashboard built using Microsoft Power BI and Microsoft Excel.
 
-It provides insights into:
-
-- Total Sales
-- Total Profit
-- Total Orders
-- Customer Analysis
-- Regional Performance
-- Product Category Analysis
+The dashboard helps analyze sales performance, profit, customer behavior, product categories, and regional sales through interactive visualizations.
 
 ---
 
-## Dashboard
+## Dashboard Preview
 
-![Dashboard](screenshots/Dashboard.png)
+![Dashboard](Dashboard.png)
+
+---
+
+## Tools Used
+
+- Microsoft Power BI
+- Microsoft Excel
+- Power Query
+- DAX
+- GitHub
 
 ---
 
@@ -32,38 +35,30 @@ It provides insights into:
 
 ---
 
-## Charts
+## Dashboard Features
 
 - Sales by Region
 - Sales by Category
 - Sales by Product
-- Sales by Segment
+- Sales by Customer Segment
+- Interactive Slicers
+- Customer Details Table
 
 ---
 
-## Filters
+## Dataset
 
-- Region
-- Category
-- Order Date
-
----
-
-## Tools Used
-
-- Power BI
-- Excel
-- DAX
-- Power Query
+Retail Sales Dataset (500 Records)
 
 ---
 
 ## Files
 
-Retail_Sales_Dashboard.pbix
-
-Retail_Sales_Dataset.xlsx
-
-README.md
+| File | Description |
+|------|-------------|
+| Retail_Sales_Dashboard.pbix | Power BI Report |
+| Retail_Sales_Dataset_500_Records.xlsx | Dataset |
+| Dashboard.png | Dashboard Screenshot |
 
 ---
+
